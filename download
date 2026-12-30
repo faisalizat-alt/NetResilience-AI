@@ -1,0 +1,41 @@
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+*.egg-info/
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+# Authorized datasets, local evaluations and models
+data/
+results/
+*.pcap
+*.pcapng
+*.joblib
+*.pkl
+*.parquet
+# CSV files may contain private flow data; keep only the supplied synthetic evidence
+*.csv
+!evidence/synthetic_run/predictions.csv
+private/
+
+NetResilience_AI.html
+!flow_template.csv
+!example_flows.csv
+*.zip
+*.html
+*.pdf
+*.npz
+*.npy
+*.log
+*.json
+*.xlsx
+*.docx
+demo_data/
